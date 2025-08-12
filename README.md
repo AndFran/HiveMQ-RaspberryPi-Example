@@ -5,6 +5,12 @@ https://university.hivemq.com/mqtt-professional-training/97831
 
 To run set the values in your .env file.
 
+MQTT_BROKER=
+MQTT_USERNAME=
+MQTT_PASSWORD=
+INSECURE_SKIP_VERIFY=false
+
+
 
 You have a client and a control center
 
