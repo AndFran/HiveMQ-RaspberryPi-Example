@@ -6,8 +6,11 @@ https://university.hivemq.com/mqtt-professional-training/97831
 To run set the values in your .env file.
 
 MQTT_BROKER=
+
 MQTT_USERNAME=
+
 MQTT_PASSWORD=
+
 INSECURE_SKIP_VERIFY=false
 
 
@@ -22,4 +25,14 @@ It sends the sensor data
 The controlCenter is the client in their example
 In this case the SUBSCRIBER
 It receives the sensor data
+
+
+To run:
+
+Client (publisher)
+go run ./cmd/client
+
+Control center (subscriber)
+go run ./cmd/controlCenter .
+
 
